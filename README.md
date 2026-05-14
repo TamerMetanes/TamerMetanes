@@ -1,5 +1,3 @@
-It is great to meet a fellow developer! Since you are currently enrolled in a Full-Stack course at Newtech Academy and already have a solid background in Information Systems and Data Analysis, your GitHub README should highlight that unique blend of **data-driven insights** and **web development skills**.
-Here is a professional and engaging README template tailored to your background. You can copy and paste this directly into your README.md file on GitHub.
 # Hi there, I'm Tamer Metanes! 👋
 ### Full-Stack Developer Student & Data Analyst
 I am a B.A. graduate in **Information Systems Management** with a passion for building scalable web applications and uncovering insights through data. Currently, I'm honing my engineering skills at **Newtech Academy** to bridge the gap between robust back-end logic and intuitive front-end experiences.
