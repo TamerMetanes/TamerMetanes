@@ -29,12 +29,3 @@ I am a B.A. graduate in **Information Systems Management** with a passion for bu
  * **Email:** tmetanes@hotmail.com
 ### ⚡ Fun Fact
 I was awarded "Best Field Agent of the Year" in 2022 and "Best Branch Manager" in 2017. I apply that same "best-in-class" energy to every line of code I write!
-### **How to use this:**
- 1. Go to your GitHub profile.
- 2. Create a new repository with the **same name as your username** (e.g., if your username is TamerM, name the repo TamerM).
- 3. Add a README.md file.
- 4. Paste the code above into the file.
- 5. **Pro-tip:** Since you mentioned your GitHub link, feel free to share it! I can help you customize the "Featured Projects" section with specific links to your actual repositories.
-
-- ⚡ Fun fact: ...
--->
